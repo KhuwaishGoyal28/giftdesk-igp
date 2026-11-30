@@ -1,7 +1,7 @@
 /**
- * Renders the Robust Gifting brand assets from the client's real logo
+ * Renders the GiftDesk brand assets from the client's real logo
  * (public/logo-source.png — the circular navy/gold "RG" badge from
- * robustgifting.com):
+ * giftdesk.com):
  *   public/logo.png            wordmark used in the site header and footer
  *   public/icons/*.png         PWA / favicon tiles (solid navy bleed)
  *   src/app/icon.png, apple-icon.png, favicon.ico

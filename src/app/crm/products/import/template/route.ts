@@ -42,7 +42,7 @@ export async function GET() {
   return new NextResponse(`${HEADERS.join(',')}\r\n`, {
     headers: {
       'Content-Type': 'text/csv; charset=utf-8',
-      'Content-Disposition': 'attachment; filename="robust-gifting-product-import-template.csv"',
+      'Content-Disposition': 'attachment; filename="giftdesk-product-import-template.csv"',
       'Cache-Control': 'no-store',
     },
   })

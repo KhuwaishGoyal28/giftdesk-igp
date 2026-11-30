@@ -1,6 +1,6 @@
 export function confirmSignupEmail({ confirmUrl, name }: { confirmUrl: string; name: string }): { subject: string; html: string } {
   return {
-    subject: 'Confirm your Robust Gifting account',
+    subject: 'Confirm your GiftDesk account',
     html: `
 <!DOCTYPE html>
 <html>
@@ -11,14 +11,14 @@ export function confirmSignupEmail({ confirmUrl, name }: { confirmUrl: string; n
           <table role="presentation" width="480" cellpadding="0" cellspacing="0" style="max-width:480px;background-color:#ffffff;border-radius:8px;overflow:hidden;">
             <tr>
               <td style="background-color:#0D1B2A;padding:28px 32px;">
-                <span style="font-size:20px;color:#ffffff;">Robust Gifting</span>
+                <span style="font-size:20px;color:#ffffff;">GiftDesk</span>
               </td>
             </tr>
             <tr>
               <td style="padding:32px;">
                 <h1 style="margin:0 0 16px;font-size:20px;color:#1B2430;font-weight:normal;">Confirm your email</h1>
                 <p style="margin:0 0 24px;font-size:14px;line-height:1.6;color:#5C6570;font-family:Arial,sans-serif;">
-                  ${name ? `Hi ${name}, thanks` : 'Thanks'} for creating a Robust Gifting account. Click the button below to confirm your email address and sign in.
+                  ${name ? `Hi ${name}, thanks` : 'Thanks'} for creating a GiftDesk account. Click the button below to confirm your email address and sign in.
                 </p>
                 <table role="presentation" cellpadding="0" cellspacing="0">
                   <tr>
@@ -37,7 +37,7 @@ export function confirmSignupEmail({ confirmUrl, name }: { confirmUrl: string; n
             <tr>
               <td style="padding:20px 32px;border-top:1px solid #E2E8F0;">
                 <p style="margin:0;font-size:11px;color:#94A3B8;font-family:Arial,sans-serif;">
-                  Robust Gifting — Corporate gifting, from enquiry to payment.
+                  GiftDesk — Corporate gifting, from enquiry to payment.
                 </p>
               </td>
             </tr>
@@ -52,7 +52,7 @@ export function confirmSignupEmail({ confirmUrl, name }: { confirmUrl: string; n
 
 export function passwordResetEmail({ resetUrl }: { resetUrl: string }): { subject: string; html: string } {
   return {
-    subject: 'Reset your Robust Gifting password',
+    subject: 'Reset your GiftDesk password',
     html: `
 <!DOCTYPE html>
 <html>
@@ -63,14 +63,14 @@ export function passwordResetEmail({ resetUrl }: { resetUrl: string }): { subjec
           <table role="presentation" width="480" cellpadding="0" cellspacing="0" style="max-width:480px;background-color:#ffffff;border-radius:8px;overflow:hidden;">
             <tr>
               <td style="background-color:#0D1B2A;padding:28px 32px;">
-                <span style="font-size:20px;color:#ffffff;">Robust Gifting</span>
+                <span style="font-size:20px;color:#ffffff;">GiftDesk</span>
               </td>
             </tr>
             <tr>
               <td style="padding:32px;">
                 <h1 style="margin:0 0 16px;font-size:20px;color:#1B2430;font-weight:normal;">Reset your password</h1>
                 <p style="margin:0 0 24px;font-size:14px;line-height:1.6;color:#5C6570;font-family:Arial,sans-serif;">
-                  We received a request to reset the password for your Robust Gifting account. Click the button below to choose a new one. This link expires in 1 hour.
+                  We received a request to reset the password for your GiftDesk account. Click the button below to choose a new one. This link expires in 1 hour.
                 </p>
                 <table role="presentation" cellpadding="0" cellspacing="0">
                   <tr>
@@ -89,7 +89,7 @@ export function passwordResetEmail({ resetUrl }: { resetUrl: string }): { subjec
             <tr>
               <td style="padding:20px 32px;border-top:1px solid #E2E8F0;">
                 <p style="margin:0;font-size:11px;color:#94A3B8;font-family:Arial,sans-serif;">
-                  Robust Gifting — Corporate gifting, from enquiry to payment.
+                  GiftDesk — Corporate gifting, from enquiry to payment.
                 </p>
               </td>
             </tr>
@@ -121,7 +121,7 @@ export function teamInviteEmail({
   const safeRole = escapeHtml(roleLabel)
   const safeInviter = escapeHtml(invitedBy)
   return {
-    subject: 'You have been invited to Robust Gifting',
+    subject: 'You have been invited to GiftDesk',
     html: `
 <!DOCTYPE html>
 <html>
@@ -132,14 +132,14 @@ export function teamInviteEmail({
           <table role="presentation" width="480" cellpadding="0" cellspacing="0" style="max-width:480px;background-color:#ffffff;border-radius:8px;overflow:hidden;">
             <tr>
               <td style="background-color:#0D1B2A;padding:28px 32px;">
-                <span style="font-size:20px;color:#ffffff;">Robust Gifting</span>
+                <span style="font-size:20px;color:#ffffff;">GiftDesk</span>
               </td>
             </tr>
             <tr>
               <td style="padding:32px;">
                 <h1 style="margin:0 0 16px;font-size:20px;color:#1B2430;font-weight:normal;">Welcome, ${safeName}</h1>
                 <p style="margin:0 0 24px;font-size:14px;line-height:1.6;color:#5C6570;font-family:Arial,sans-serif;">
-                  ${safeInviter} has given you access to the Robust Gifting CRM as <strong>${safeRole}</strong>. Click the button below to set your password and sign in. This link expires in 1 hour; if it does, ask your admin to resend the invite or use "Forgot password" on the sign-in page.
+                  ${safeInviter} has given you access to the GiftDesk CRM as <strong>${safeRole}</strong>. Click the button below to set your password and sign in. This link expires in 1 hour; if it does, ask your admin to resend the invite or use "Forgot password" on the sign-in page.
                 </p>
                 <table role="presentation" cellpadding="0" cellspacing="0">
                   <tr>
@@ -192,7 +192,7 @@ export function requirementUpdateEmail({
       <tr>
         <td align="center">
           <table role="presentation" width="480" cellpadding="0" cellspacing="0" style="max-width:480px;background-color:#ffffff;border-radius:8px;overflow:hidden;">
-            <tr><td style="background-color:#0D1B2A;padding:28px 32px;"><span style="font-size:20px;color:#ffffff;">Robust Gifting</span></td></tr>
+            <tr><td style="background-color:#0D1B2A;padding:28px 32px;"><span style="font-size:20px;color:#ffffff;">GiftDesk</span></td></tr>
             <tr>
               <td style="padding:32px;color:#1B2430;font-size:15px;line-height:1.6;">
                 <p style="margin:0 0 12px;">Hi ${safeName},</p>
@@ -215,7 +215,7 @@ export function staffAlertEmail({ title, lines, url }: { title: string; lines: s
   const body = lines.map((line) => `<p style="margin:0 0 10px;">${escapeHtml(line)}</p>`).join('')
   const safeUrl = escapeHtml(url)
   return {
-    subject: `[Robust Gifting CRM] ${title}`.slice(0, 150),
+    subject: `[GiftDesk CRM] ${title}`.slice(0, 150),
     html: `
 <!DOCTYPE html>
 <html>
@@ -224,7 +224,7 @@ export function staffAlertEmail({ title, lines, url }: { title: string; lines: s
       <tr>
         <td align="center">
           <table role="presentation" width="480" cellpadding="0" cellspacing="0" style="max-width:480px;background-color:#ffffff;border-radius:8px;overflow:hidden;">
-            <tr><td style="background-color:#0D1B2A;padding:24px 32px;"><span style="font-size:18px;color:#ffffff;">Robust Gifting CRM</span></td></tr>
+            <tr><td style="background-color:#0D1B2A;padding:24px 32px;"><span style="font-size:18px;color:#ffffff;">GiftDesk CRM</span></td></tr>
             <tr>
               <td style="padding:28px 32px;color:#1B2430;font-size:15px;line-height:1.6;">
                 <h1 style="margin:0 0 14px;font-size:18px;font-weight:normal;">${safeTitle}</h1>
@@ -246,7 +246,7 @@ export function productAvailableEmail({ name, summary, url }: { name: string; su
   const safeSummary = escapeHtml(summary)
   const safeUrl = escapeHtml(url)
   return {
-    subject: 'New products in your Robust Gifting catalogue',
+    subject: 'New products in your GiftDesk catalogue',
     html: `
 <!DOCTYPE html>
 <html>
@@ -255,7 +255,7 @@ export function productAvailableEmail({ name, summary, url }: { name: string; su
       <tr>
         <td align="center">
           <table role="presentation" width="480" cellpadding="0" cellspacing="0" style="max-width:480px;background-color:#ffffff;border-radius:8px;overflow:hidden;">
-            <tr><td style="background-color:#0D1B2A;padding:28px 32px;"><span style="font-size:20px;color:#ffffff;">Robust Gifting</span></td></tr>
+            <tr><td style="background-color:#0D1B2A;padding:28px 32px;"><span style="font-size:20px;color:#ffffff;">GiftDesk</span></td></tr>
             <tr>
               <td style="padding:32px;color:#1B2430;font-size:15px;line-height:1.6;">
                 <p style="margin:0 0 12px;">Hi ${safeName},</p>
@@ -300,7 +300,7 @@ export function orderEmail({
       <tr>
         <td align="center">
           <table role="presentation" width="480" cellpadding="0" cellspacing="0" style="max-width:480px;background-color:#ffffff;border-radius:8px;overflow:hidden;">
-            <tr><td style="background-color:#0D1B2A;padding:28px 32px;"><span style="font-size:20px;color:#ffffff;">Robust Gifting</span></td></tr>
+            <tr><td style="background-color:#0D1B2A;padding:28px 32px;"><span style="font-size:20px;color:#ffffff;">GiftDesk</span></td></tr>
             <tr>
               <td style="padding:32px;color:#1B2430;font-size:15px;line-height:1.6;">
                 <p style="margin:0 0 12px;">Hi ${safeName},</p>

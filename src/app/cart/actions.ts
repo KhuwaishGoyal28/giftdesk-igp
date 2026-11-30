@@ -81,7 +81,7 @@ export async function submitCartQuote(formData: FormData): Promise<{ error?: str
   if (!companyId) {
     const { data: created, error } = await admin
       .from('companies')
-      .insert({ name: companyName, status: 'prospect', owner_id: ownerId, notes: 'Created from the public Robust Gifting cart (bulk quote).' })
+      .insert({ name: companyName, status: 'prospect', owner_id: ownerId, notes: 'Created from the public GiftDesk cart (bulk quote).' })
       .select('id')
       .single()
     if (error || !created) return { error: 'Unable to save this enquiry. Please try again.' }

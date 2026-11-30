@@ -34,7 +34,7 @@ export default async function CheckoutPayPage({ params }: { params: Promise<{ id
       checkoutId: id,
       txnId: payment.provider_txn_id,
       amount: Number(payment.amount),
-      productInfo: `Robust Gifting order (${id.slice(0, 8)})`,
+      productInfo: `GiftDesk order (${id.slice(0, 8)})`,
       customerName: checkout.customer_name,
       customerEmail: checkout.customer_email,
       customerPhone: checkout.customer_phone,

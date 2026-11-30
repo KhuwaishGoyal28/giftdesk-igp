@@ -11,7 +11,7 @@ import { catalogueHref } from '@/lib/site/gift-mode'
 
 export const metadata: Metadata = {
   title: 'Categories',
-  description: 'Browse Robust Gifting gifts by category.',
+  description: 'Browse GiftDesk gifts by category.',
 }
 
 export default async function CategoriesPage() {

@@ -53,7 +53,7 @@ export function SiteFooter({
       <div className="mx-auto max-w-[1280px] px-4 pb-8 pt-12 sm:px-[80px]">
         <div className="grid gap-10 md:grid-cols-[1.2fr_2fr]">
           <div>
-            <Image src="/logo.png" alt="Robust Gifting" width={600} height={600} className="h-16 w-16" />
+            <Image src="/logo.png" alt="GiftDesk" width={600} height={600} className="h-16 w-16" />
             <p className="mt-4 font-serif text-[22px] text-[#B08A4E]">{personalized ? 'Gifts made personal' : 'Corporate gifting, done properly'}</p>
             <p className="mt-2 max-w-sm text-[13px] leading-relaxed text-[#14141F]/80">
               {personalized
@@ -106,7 +106,7 @@ export function SiteFooter({
         </div>
 
         <div className="mt-10 border-t border-[#E6DCCD] pt-5 text-center text-[11px] text-[#14141F]/70">
-          <p>© {new Date().getFullYear()}, Robust Gifting</p>
+          <p>© {new Date().getFullYear()}, GiftDesk</p>
         </div>
       </div>
     </footer>

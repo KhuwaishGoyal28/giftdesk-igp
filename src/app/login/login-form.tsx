@@ -104,7 +104,7 @@ export function LoginForm({
         <div className="relative flex h-full flex-col justify-between p-12 text-white">
           <Link href="/home" className="flex items-center gap-3">
             <MediaImage entry={media('site', 'logo')} alt="" className="h-12 w-12 rounded-full" />
-            <span className="font-serif text-[22px]">Robust Gifting</span>
+            <span className="font-serif text-[22px]">GiftDesk</span>
           </Link>
           <div className="max-w-md self-end">
             <p className="text-[11px] font-medium uppercase tracking-[0.24em] text-[#DDBA74]">Your account</p>
@@ -118,7 +118,7 @@ export function LoginForm({
 
       <div className="flex flex-col justify-center bg-[#FBF7F0] px-4 py-10 sm:px-6 lg:px-14">
       <div className="space-y-2 text-center sm:mx-auto sm:w-full sm:max-w-md">
-        <Link href="/home" aria-label="Robust Gifting home" className="mx-auto inline-flex items-center gap-2.5 lg:hidden">
+        <Link href="/home" aria-label="GiftDesk home" className="mx-auto inline-flex items-center gap-2.5 lg:hidden">
           <MediaImage entry={media('site', 'logo')} alt="" className="h-11 w-11 rounded-full" />
         </Link>
         <h1 className="font-serif text-[32px] leading-tight text-[#16152B]">{corporate ? 'Sign in for corporate prices' : 'Welcome back'}</h1>

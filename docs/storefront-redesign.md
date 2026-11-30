@@ -20,7 +20,7 @@ Public storefront only. CRM (`/crm`), client portal (`/portal`), APIs, database 
 | "Popular picks" rail | Real order lines + shortlist interests (existing `trending-data.ts`); falls back to "Editor's picks" when there is no activity |
 | Hero banners | Any live rows in `site_banners` (CRM > Banners) are shown first; currently none exist |
 | Figures row | Counts computed from the live catalogue (products, ranges, gift sets, categories) |
-| Order steps / "Why Robust Gifting" | Describes what the CRM actually does (quotation with line-by-line decisions, mockups, staged production, courier tracking, GST invoice) |
+| Order steps / "Why GiftDesk" | Describes what the CRM actually does (quotation with line-by-line decisions, mockups, staged production, courier tracking, GST invoice) |
 
 ## What was generated (kept separate from business data)
 
@@ -64,7 +64,7 @@ Public storefront only. CRM (`/crm`), client portal (`/portal`), APIs, database 
 
 ## Cart, shipping and quotes (same backend as the live site)
 
-The live deployment (robust-gifting-crm-jet.vercel.app) runs this same code, so no backend was ported; the new UI
+The live deployment (giftdesk-crm-jet.vercel.app) runs this same code, so no backend was ported; the new UI
 now uses all of it:
 
 - **Cart** (`/cart`): localStorage cart, prices re-checked against the database (`refreshCartPrices`), shipping from

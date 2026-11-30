@@ -175,7 +175,7 @@ export function MakeItYours({ mode = 'corporate', cta }: { mode?: 'personalized'
       <div className="relative z-10 -mt-16 grid items-end p-6 sm:-mt-20 sm:p-10 lg:mt-0 lg:min-h-[560px] lg:grid-cols-[1fr_0.9fr] lg:items-center lg:p-14">
         <div className="max-w-xl">
           <p className="flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.28em] text-[#E9D29E]">
-            <span aria-hidden="true" className="h-px w-7 bg-current opacity-60" /> {personal ? 'The Robust Gifting finish' : 'Corporate branding'}
+            <span aria-hidden="true" className="h-px w-7 bg-current opacity-60" /> {personal ? 'The GiftDesk finish' : 'Corporate branding'}
           </p>
           <h2 className="mt-3 font-serif text-[36px] font-normal leading-[1.04] tracking-[-0.01em] sm:text-[52px]">
             {personal ? (

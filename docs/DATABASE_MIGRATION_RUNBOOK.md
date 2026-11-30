@@ -1,7 +1,7 @@
 # Database migration runbook — migrations 20261026 to 20261039
 
 Status: **APPLIED AND VERIFIED on 28 October 2026 (all 14 migrations, 20261026 to 20261039)** to the live project
-`zrfetfibatcuvwogyvjn` (robust-gifting-crm). Sections 1 to 8 below are the pre-migration review and are kept as the record of
+`zrfetfibatcuvwogyvjn` (giftdesk-crm). Sections 1 to 8 below are the pre-migration review and are kept as the record of
 why each migration exists; section 0 is what actually happened.
 
 ## 0. What actually happened on 28 October 2026 (applied by Claude under the owner's written authorisation)
@@ -10,9 +10,9 @@ The owner authorised direct application provided a backup was taken and verified
 
 | Step | Result |
 |---|---|
-| Project identity | Supabase project id `zrfetfibatcuvwogyvjn` (name robust-gifting-crm), the same reference as the application's `.env`, database `postgres` |
+| Project identity | Supabase project id `zrfetfibatcuvwogyvjn` (name giftdesk-crm), the same reference as the application's `.env`, database `postgres` |
 | Data API state | **Restricted by Supabase: HTTP 402 `exceed_egress_quota`** for REST, Auth and Storage, even for anonymous requests (Free plan). The site/API is down for everyone until the plan is upgraded or the quota resets. Only the management SQL channel works. |
-| Backup | Free plan has **no automatic backups**. A file export through the data API was impossible (402). Instead a verified full-fidelity snapshot of all 11 tables was taken **inside the database** in the private schema `backup_20261028` (no API access, RLS on): every table's row count and md5 equal to its source (products 524 `676223b6…`, product_suppliers 524, profiles 16, role_permissions 28, permissions 12, companies 12, orders 2, order_items 2, notifications 2, org_settings 1, tasks 0), plus table `backup_20261028.definitions` with 72 saved definitions (20 functions with ACLs, 26 policies, view, constraints, 10 table ACLs, 12 triggers). Manifest: `C:\VI\Robust Gifting\db-backup-2026-10-28\README.txt` (and the file-export script `export_backup.mjs` to run once the API is restored). **The snapshot schema still exists; drop it only with the owner's approval.** |
+| Backup | Free plan has **no automatic backups**. A file export through the data API was impossible (402). Instead a verified full-fidelity snapshot of all 11 tables was taken **inside the database** in the private schema `backup_20261028` (no API access, RLS on): every table's row count and md5 equal to its source (products 524 `676223b6…`, product_suppliers 524, profiles 16, role_permissions 28, permissions 12, companies 12, orders 2, order_items 2, notifications 2, org_settings 1, tasks 0), plus table `backup_20261028.definitions` with 72 saved definitions (20 functions with ACLs, 26 policies, view, constraints, 10 table ACLs, 12 triggers). Manifest: `C:\VI\GiftDesk\db-backup-2026-10-28\README.txt` (and the file-export script `export_backup.mjs` to run once the API is restored). **The snapshot schema still exists; drop it only with the owner's approval.** |
 | Batch A (26 to 32) | Applied one file at a time, each verified; `docs/verification/batch-a.sql`: **all 24 checks and query 2 PASS** |
 | Batch B+C (33 to 39) | One maintenance session in file order. 33, 34, 35, 36, 37, 38 applied and verified individually. **39 FAILED on its first run**: `ERROR 42P13 cannot remove parameter defaults from existing function` (my `CREATE OR REPLACE` for `assign_order` and `record_campaign_event` omitted the live functions' parameter defaults; the offline parser cannot catch this). The whole file was one implicit transaction, so it rolled back completely (verified: every old definition intact, nothing partial). The file was corrected (defaults added), a regression test `scripts/test-migration-signatures.mts` was added (it fails on the old text, verified), and 39 was applied cleanly. |
 | Function integrity | The `md5(prosrc)` of **all 30 functions** created or replaced by the migrations equals the md5 of the same body in the migration files: **30/30 identical** |

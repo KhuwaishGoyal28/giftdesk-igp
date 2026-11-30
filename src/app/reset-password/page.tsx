@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Choose a new password',
-  description: "Set a new password for your Robust Gifting account.",
+  description: "Set a new password for your GiftDesk account.",
   robots: { index: false },
 }
 

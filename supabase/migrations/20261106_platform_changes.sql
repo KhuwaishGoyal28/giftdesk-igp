@@ -1,6 +1,6 @@
 -- NOT APPLIED - review before running
 -- Migration: 20261106_platform_changes.sql
--- Topic: Robust Gifting platform changes (Aayush, 5 Nov 2026):
+-- Topic: GiftDesk platform changes (Aayush, 5 Nov 2026):
 --   B2B price + per-product GST rate, corporate catalogue only for company-linked users, standard shipping slabs,
 --   promo codes at the final checkout step, GST-inclusive checkout breakup and company billing details,
 --   invoice buyer details, courier tracking links, corporate product-type subcategories.

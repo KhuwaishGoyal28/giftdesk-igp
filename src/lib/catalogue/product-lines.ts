@@ -88,7 +88,7 @@ export function isStyleCode(name: string) {
 }
 
 /**
- * The public Robust Gifting code for a product. Supplier SKUs (HGS-…) are never shown publicly: the RG code is
+ * The public GiftDesk code for a product. Supplier SKUs (HGS-…) are never shown publicly: the RG code is
  * either the product's own name when that is a code, or the supplier SKU with the supplier prefix swapped for RG.
  * Products with neither (e.g. named diaries with an NO-… SKU) have no public code.
  */

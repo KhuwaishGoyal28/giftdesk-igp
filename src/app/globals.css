@@ -301,7 +301,7 @@ form [aria-invalid="true"] {
   .photo-wall, .photo-wall-reverse { animation: none; }
 }
 
-/* ───────────────────────────── Robust Gifting storefront (2026-11 redesign) ─────────────────────────────
+/* ───────────────────────────── GiftDesk storefront (2026-11 redesign) ─────────────────────────────
    Ink (from the logo) + champagne gold on warm paper. Scoped to .store-skin so the CRM and portal keep their look. */
 .store-skin {
   --rg-ink: #16152B;

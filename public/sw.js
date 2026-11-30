@@ -1,8 +1,8 @@
-/* Robust Gifting PWA service worker */
+/* GiftDesk PWA service worker */
 // Bumped from v1: v1 cached every page navigation, including signed-in CRM /
 // portal / checkout HTML. Activating v2 deletes that old cache. v4: failed page loads show the offline page instead of
 // the cached home page.
-const CACHE = 'robust-gifting-pwa-v4'
+const CACHE = 'giftdesk-pwa-v4'
 const PRECACHE = ['/icons/icon-192.png', '/icons/icon-512.png', '/icons/apple-touch-icon.png', '/offline.html']
 
 // Only public, non-personal pages are ever stored for offline use. Anything

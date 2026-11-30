@@ -29,7 +29,7 @@ export function CartQuoteForm({ items, onSuccess }: { items: CartItem[]; onSucce
   if (success) {
     return (
       <SuccessNote>
-        We have received your enquiry for {items.length} item{items.length === 1 ? '' : 's'}. A Robust Gifting account
+        We have received your enquiry for {items.length} item{items.length === 1 ? '' : 's'}. A GiftDesk account
         manager will follow up with a quotation.
       </SuccessNote>
     )

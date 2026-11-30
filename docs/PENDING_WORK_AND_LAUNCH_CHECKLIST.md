@@ -1,11 +1,11 @@
-# Robust Gifting CRM: pending work, RG status and launch checklist
+# GiftDesk CRM: pending work, RG status and launch checklist
 
 **STATUS 28 October 2026 (read this first).** Migrations 20261026 to 20261039 are **applied and verified** in Supabase project `zrfetfibatcuvwogyvjn`; about 225 real-database checks passed (details: `docs/DATABASE_MIGRATION_RUNBOOK.md` section 0). The 524 products are unchanged (fingerprint identical). **Critical blocker found: Supabase has restricted the project's data API (HTTP 402 `exceed_egress_quota`, Free plan): the B2C store, client portal, CRM and sign-in cannot reach the database for anyone.** Fix: upgrade the plan (or remove the spend cap) or wait for the quota to reset, then re-test. Until then every application-level test is BLOCKED. The rest of this file was written earlier and its migration table is kept as the record of what each migration is; where it says "apply" the work is done.
 
 **Rechecked later on 28 October:** the data API is still HTTP 402. The external backup export and all application-level tests remain BLOCKED; the real-database tests are now saved in `scripts/db-tests/` and passed 223 of 223. A public-catalogue caching defect (an outage was cached for 60 s) was found and fixed (`scripts/test-catalogue-cache.mts`). While the API is down `/catalogue` shows "0 products / No gifts match" (safe but misleading).
 
 **Open items, in order:**
-1. Restore the data API (plan upgrade / quota reset), then run the CSV/JSON backup export (`C:\VI\Robust Gifting\db-backup-2026-10-28\export_backup.mjs`) and decide whether to drop the in-database snapshot `backup_20261028` (needs your approval; it is private and harmless).
+1. Restore the data API (plan upgrade / quota reset), then run the CSV/JSON backup export (`C:\VI\GiftDesk\db-backup-2026-10-28\export_backup.mjs`) and decide whether to drop the in-database snapshot `backup_20261028` (needs your approval; it is private and harmless).
 2. Test the application against the live database: login for each role, portal and CRM pages, B2C checkout in demo mode, order tracking, reconciliation and notification endpoints, 375px layouts. Use `docs/MANUAL_TESTING_GUIDE.md`.
 3. Concurrency checks (two simultaneous payments / sample moves) were not possible with the available tools.
 4. Business decisions still open: which roles may see costs/margins; whether to approve the proposed `docs/proposed/20261040_order_costs_confirmed.sql`; company auto-linking by e-mail domain; real delivery charge and free-delivery threshold (currently 0 / empty).

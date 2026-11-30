@@ -12,7 +12,7 @@ import { getGiftMode } from '@/lib/site/gift-mode-server'
 
 export const metadata: Metadata = {
   title: 'Collections',
-  description: 'Robust Gifting collections and occasions, grouped from the live catalogue.',
+  description: 'GiftDesk collections and occasions, grouped from the live catalogue.',
 }
 
 export default async function CollectionsPage() {

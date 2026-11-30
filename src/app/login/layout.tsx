@@ -5,8 +5,8 @@ export const dynamic = "force-dynamic"
 
 export const metadata: Metadata = {
   title: "Sign in",
-  description: "Sign in to your Robust Gifting account for company prices, quotations and orders.",
-  applicationName: "Robust Gifting",
+  description: "Sign in to your GiftDesk account for company prices, quotations and orders.",
+  applicationName: "GiftDesk",
 }
 
 export default function LoginLayout({ children }: { children: ReactNode }) {

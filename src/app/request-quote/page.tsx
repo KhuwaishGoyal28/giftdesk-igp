@@ -20,7 +20,7 @@ function occasionTitle(slug: string | undefined): string | null {
 
 export const metadata: Metadata = {
   title: 'Request a Quote',
-  description: 'Tell us the occasion, quantity and date. Robust Gifting replies with a quotation including branding, packing and delivery.',
+  description: 'Tell us the occasion, quantity and date. GiftDesk replies with a quotation including branding, packing and delivery.',
 }
 
 export default async function RequestQuotePage({

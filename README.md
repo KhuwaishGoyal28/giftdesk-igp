@@ -1,4 +1,4 @@
-# Robust Gifting
+# GiftDesk
 
 B2B corporate gifting CRM/ERP. Manage a customer from first enquiry through fulfilment, invoice, and payment.
 
@@ -55,14 +55,14 @@ Seeded Auth users for the demo environment (developer reference — not shown on
 
 Password for all demo users: `Robust-Demo-2026!`
 
-- `admin@robustgifting.demo` — Admin
-- `sales@robustgifting.demo` — Sales
-- `ops@robustgifting.demo` — Operations
-- `accounts@robustgifting.demo` — Accounts
-- `management@robustgifting.demo` — Management
-- `procurement@robustgifting.demo` — Operations (Procurement)
-- `printing@robustgifting.demo` — Operations (Printing)
-- `logistics@robustgifting.demo` — Operations (Logistics)
+- `admin@giftdesk.demo` — Admin
+- `sales@giftdesk.demo` — Sales
+- `ops@giftdesk.demo` — Operations
+- `accounts@giftdesk.demo` — Accounts
+- `management@giftdesk.demo` — Management
+- `procurement@giftdesk.demo` — Operations (Procurement)
+- `printing@giftdesk.demo` — Operations (Printing)
+- `logistics@giftdesk.demo` — Operations (Logistics)
 - `priya@wipro.example` — Client Admin (Wipro)
 - `rahul@nexora.example` — Client Admin (Nexora)
 
@@ -70,10 +70,10 @@ These are demo-only credentials for a demo dataset. Rotate them before any produ
 
 ## Deploy
 
-Production: https://robust-gifting-crm-corporate-gifting.vercel.app
+Production: https://giftdesk-crm-corporate-gifting.vercel.app
 
-Repository: https://github.com/VIAayush/robust-gifting-crm
-Vercel project: `robust-gifting-crm` (Vercel project names must be lowercase)
+Repository: https://github.com/VIAayush/giftdesk-crm
+Vercel project: `giftdesk-crm` (Vercel project names must be lowercase)
 Supabase project: `zrfetfibatcuvwogyvjn` (ap-south-1)
 
 ### Environment variables

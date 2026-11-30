@@ -23,7 +23,7 @@ export default function GlobalError({
             }}
           >
             <h1 style={{ fontSize: 18, fontWeight: 400, color: '#0D1B2A', margin: 0 }}>
-              Robust Gifting could not load
+              GiftDesk could not load
             </h1>
             <p style={{ fontSize: 14, fontFamily: 'system-ui, sans-serif', color: '#64748B', marginTop: 8 }}>
               An unexpected error occurred while starting the application.

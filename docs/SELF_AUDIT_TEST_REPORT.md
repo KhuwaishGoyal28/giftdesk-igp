@@ -1,6 +1,6 @@
 # Self-audit test report
 
-Date: 27 October 2026. Scope: the Robust Gifting CRM against `Robust Gifting CRM - Scope of Work-final.pdf`.
+Date: 27 October 2026. Scope: the GiftDesk CRM against `GiftDesk CRM - Scope of Work-final.pdf`.
 Local URL: http://localhost:3000. **Update, 28 October 2026:** migrations 20261026 to 20261039 have since been applied and verified against Supabase project `zrfetfibatcuvwogyvjn` (see "Real-database results" below). The first part of this report (27 October) was written before the database was available and is kept as written; where it says "not contacted" or "not applied" it is superseded by the update. Nothing is committed, pushed or deployed; no existing business row was changed (the 524 products fingerprint is identical before and after).
 
 ## How to read the evidence

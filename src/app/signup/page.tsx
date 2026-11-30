@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Create an account',
-  description: "Create a Robust Gifting account to save gifts, track orders and, with a work email, see your company's prices.",
+  description: "Create a GiftDesk account to save gifts, track orders and, with a work email, see your company's prices.",
   robots: { index: false },
 }
 

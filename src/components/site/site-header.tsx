@@ -145,8 +145,8 @@ export function SiteHeader({
         <div>
           <GiftModeToggle mode={mode} />
         </div>
-        <Link href="/home" className="flex flex-col items-center px-4" aria-label="Robust Gifting home">
-          <Image src="/logo.png" alt="Robust Gifting" width={600} height={600} className="h-[78px] w-[78px] drop-shadow-[0_4px_10px_rgba(20,20,31,0.25)]" priority />
+        <Link href="/home" className="flex flex-col items-center px-4" aria-label="GiftDesk home">
+          <Image src="/logo.png" alt="GiftDesk" width={600} height={600} className="h-[78px] w-[78px] drop-shadow-[0_4px_10px_rgba(20,20,31,0.25)]" priority />
         </Link>
         <div className="flex items-center justify-end gap-9">
           <form onSubmit={submitSearch} className="relative w-[241px]" role="search">
@@ -223,7 +223,7 @@ export function SiteHeader({
       <div className="border-b border-[#E6DCCD] bg-[#F6F1E8] lg:border-b-0">
         <div className="mx-auto flex h-16 lg:hidden max-w-7xl items-center justify-between gap-3 px-4 sm:h-20 sm:px-6 lg:px-8">
           <Link href="/home" className="flex items-center">
-            <Image src="/logo.png" alt="Robust Gifting" width={600} height={600} className="h-12 w-12 sm:h-16 sm:w-16" priority />
+            <Image src="/logo.png" alt="GiftDesk" width={600} height={600} className="h-12 w-12 sm:h-16 sm:w-16" priority />
           </Link>
 
           <nav className="hidden items-center gap-5 text-[13px] text-[#14141F] lg:flex xl:gap-7">

@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Reset your password',
-  description: "Get a link to reset your Robust Gifting password.",
+  description: "Get a link to reset your GiftDesk password.",
   robots: { index: false },
 }
 

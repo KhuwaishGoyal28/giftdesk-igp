@@ -61,7 +61,7 @@ export function StoreFooter({ workspaceHref, workspaceLabel, mode = 'corporate',
         <div className="grid gap-12 lg:grid-cols-[1.1fr_2.4fr]">
           <div>
             <div className="flex items-center gap-3">
-              <Image src="/logo.png" alt="Robust Gifting logo" width={112} height={112} className="h-14 w-14 rounded-full" />
+              <Image src="/logo.png" alt="GiftDesk logo" width={112} height={112} className="h-14 w-14 rounded-full" />
               <span className="leading-none">
                 <span className="block font-serif text-[24px]">Robust</span>
                 <span className="mt-1 block text-[10px] font-medium uppercase tracking-[0.42em] text-[var(--rg-gold-2)]">Gifting</span>
@@ -81,7 +81,7 @@ export function StoreFooter({ workspaceHref, workspaceLabel, mode = 'corporate',
               ) : null}
               {whatsapp ? (
                 <li>
-                  <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hi Robust Gifting, I would like a quote.')}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-white"><MessageCircle size={14} className="text-[var(--rg-gold-2)]" aria-hidden="true" />WhatsApp us</a>
+                  <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hi GiftDesk, I would like a quote.')}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-white"><MessageCircle size={14} className="text-[var(--rg-gold-2)]" aria-hidden="true" />WhatsApp us</a>
                 </li>
               ) : null}
               {email ? (

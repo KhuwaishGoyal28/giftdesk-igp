@@ -94,7 +94,7 @@ export async function submitPublicQuote(formData: FormData): Promise<{ error?: s
         name: companyName,
         status: 'prospect',
         owner_id: owner?.id || null,
-        notes: 'Created from the public Robust Gifting catalogue quote form.',
+        notes: 'Created from the public GiftDesk catalogue quote form.',
       })
       .select('id')
       .single()

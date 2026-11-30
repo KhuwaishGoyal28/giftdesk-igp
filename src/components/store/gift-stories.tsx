@@ -212,7 +212,7 @@ function StoryPlayer({ stories, index, onClose, onIndex }: { stories: StoryCard[
   )
 }
 
-/** Shoppable video row (FNP-style idea, Robust Gifting execution): portrait clips, each linked to the gifts in it. */
+/** Shoppable video row (FNP-style idea, GiftDesk execution): portrait clips, each linked to the gifts in it. */
 export function GiftStories({ stories }: { stories: StoryCard[] }) {
   const [open, setOpen] = useState<number | null>(null)
   const reduced = useReducedMotion()

@@ -18,7 +18,7 @@ export type SellerInfo = {
 
 export function getDefaultSellerInfo(orgSettings?: { organisation_name?: string } | null): SellerInfo {
   return {
-    name: orgSettings?.organisation_name || process.env.NEXT_PUBLIC_APP_NAME || 'Robust Gifting',
+    name: orgSettings?.organisation_name || process.env.NEXT_PUBLIC_APP_NAME || 'GiftDesk',
     // TODO(client): Replace with client registered GSTIN
     gstin: '27AAAAA0000A1Z5',
     // TODO(client): Replace with client registered office address

@@ -93,7 +93,7 @@ export async function recordWebsiteLead(admin: SupabaseClient, input: WebsiteLea
         status: individual ? 'active' : 'prospect',
         ...(individual ? { company_type: INDIVIDUAL_COMPANY_TYPE } : {}),
         owner_id: owner,
-        notes: 'Created from the Robust Gifting website.',
+        notes: 'Created from the GiftDesk website.',
       })
       .select('id')
       .single()
@@ -108,7 +108,7 @@ export async function recordWebsiteLead(admin: SupabaseClient, input: WebsiteLea
   if (!contact) {
     const { data: created, error } = await admin
       .from('contacts')
-      .insert({ company_id: companyId, full_name: fullName, email, phone, contact_type: 'primary', kind, notes: 'Added from the Robust Gifting website.' })
+      .insert({ company_id: companyId, full_name: fullName, email, phone, contact_type: 'primary', kind, notes: 'Added from the GiftDesk website.' })
       .select('id, company_id, phone')
       .single()
     if (error || !created) return { ok: false, error: 'Could not save the enquiry.' }

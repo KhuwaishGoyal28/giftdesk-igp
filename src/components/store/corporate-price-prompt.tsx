@@ -100,7 +100,7 @@ export function CorporatePricePrompt({ reason }: { reason: 'anonymous' | 'pendin
             <X size={18} />
           </button>
           <div className="flex items-center gap-3">
-            <Image src="/logo.png" alt="Robust Gifting logo" width={96} height={96} className="h-12 w-12 rounded-full" />
+            <Image src="/logo.png" alt="GiftDesk logo" width={96} height={96} className="h-12 w-12 rounded-full" />
             <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[var(--rg-gold-2)]/15 text-[var(--rg-gold-2)]">
               {pending ? <Clock size={17} /> : <Lock size={17} />}
             </span>

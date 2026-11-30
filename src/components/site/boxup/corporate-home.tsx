@@ -463,7 +463,7 @@ export async function CorporateHome({ hidePrices = false }: { hidePrices?: boole
               <span className="group-open:hidden">Read more</span>
               <span className="hidden group-open:inline">Read less</span>
             </summary>
-            <p>Robust Gifting helps businesses choose, brand and deliver gifts for employees, clients and partners. Browse {products.length} products across {allCategories.length} categories, shortlist what you like and request a quotation in a few clicks.</p>
+            <p>GiftDesk helps businesses choose, brand and deliver gifts for employees, clients and partners. Browse {products.length} products across {allCategories.length} categories, shortlist what you like and request a quotation in a few clicks.</p>
             <p className="mt-3">Every order can carry your logo. We share mockups before production, handle procurement and printing, and dispatch across India with tracking at every step.</p>
           </details>
         </div>

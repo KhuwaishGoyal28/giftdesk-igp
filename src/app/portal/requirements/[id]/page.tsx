@@ -91,7 +91,7 @@ export default async function PortalRequirementDetailPage({
   const clientEvent = latestNote('client')
   const staffEvent = latestNote('staff')
   if (clientEvent) noteSources.push({ by: 'Your note', text: String(clientEvent.note), when: format(new Date(clientEvent.created_at as string), 'dd MMM yyyy, HH:mm') })
-  if (staffEvent) noteSources.push({ by: 'Message from Robust Gifting', text: String(staffEvent.note), when: format(new Date(staffEvent.created_at as string), 'dd MMM yyyy, HH:mm') })
+  if (staffEvent) noteSources.push({ by: 'Message from GiftDesk', text: String(staffEvent.note), when: format(new Date(staffEvent.created_at as string), 'dd MMM yyyy, HH:mm') })
 
   // Product search for the selection panel; only products visible to this company.
   const canSelect = stageKey === 'client_confirmed' || stageKey === 'selection_changes_requested'
@@ -228,7 +228,7 @@ export default async function PortalRequirementDetailPage({
                 <p className="font-medium text-gray-900">
                   {to}
                   <span className="ml-2 text-xs font-normal text-gray-400">
-                    {event.actor_kind === 'client' ? 'You' : event.actor_kind === 'staff' ? 'Robust Gifting' : 'System'} ·{' '}
+                    {event.actor_kind === 'client' ? 'You' : event.actor_kind === 'staff' ? 'GiftDesk' : 'System'} ·{' '}
                     {format(new Date(event.created_at as string), 'dd MMM yyyy, HH:mm')}
                   </span>
                 </p>

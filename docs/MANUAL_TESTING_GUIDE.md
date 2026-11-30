@@ -1,4 +1,4 @@
-# Manual acceptance testing guide — Robust Gifting CRM
+# Manual acceptance testing guide — GiftDesk CRM
 
 Local URL: `http://localhost:3000` (or the deployed URL when you test there).
 Status of this guide (updated 28 October 2026): migrations 26 to 39 are applied, and 223 checks (saved as `scripts/db-tests/*.sql`, rerunnable) passed **directly against the live database** (as the real database roles, rolled back afterwards; see `docs/DATABASE_MIGRATION_RUNBOOK.md` section 0). So wherever the "Automated result" column says "DB: not run" for a rule that lives in the database (permissions, cost privacy, isolation, workflow guards, quotation decisions, order conversion and costing, payments, stage history, sample stock), read it as **already PASS at the database layer**; you still need to confirm the *screen* behaves the same, which is what these manual tests are for.

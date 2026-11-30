@@ -25,10 +25,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!product) return { title: 'Product not found' }
   return {
     title: product.name,
-    description: product.description || `${product.name} — Robust Gifting corporate gifting catalogue.`,
+    description: product.description || `${product.name} — GiftDesk corporate gifting catalogue.`,
     openGraph: {
-      title: `${product.name} · Robust Gifting`,
-      description: product.description || 'Corporate gifting from Robust Gifting.',
+      title: `${product.name} · GiftDesk`,
+      description: product.description || 'Corporate gifting from GiftDesk.',
       images: product.image_url ? [{ url: product.image_url }] : undefined,
     },
   }

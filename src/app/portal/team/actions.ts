@@ -52,7 +52,7 @@ export async function inviteCompanyMember(formData: FormData): Promise<Result> {
   if (!emailAllowed(email, allowed)) return { error: `Your company only allows email addresses from: ${allowed.join(', ')}.` }
 
   const { data: existing } = await ctx.admin.from('profiles').select('id').ilike('email', exactIlike(email)).limit(1)
-  if (existing && existing.length > 0) return { error: 'Someone with this email already has an account. Contact Robust Gifting if they need access.' }
+  if (existing && existing.length > 0) return { error: 'Someone with this email already has an account. Contact GiftDesk if they need access.' }
 
   const { data: created, error: createError } = await ctx.admin.auth.admin.createUser({
     email,
@@ -80,11 +80,11 @@ export async function inviteCompanyMember(formData: FormData): Promise<Result> {
   const actionLink = link?.properties?.action_link
   let message = 'Invitation sent.'
   if (linkError || !actionLink) {
-    message = 'The account was created, but the invitation email could not be prepared. Ask Robust Gifting to resend it.'
+    message = 'The account was created, but the invitation email could not be prepared. Ask GiftDesk to resend it.'
   } else {
     const mail = teamInviteEmail({ setPasswordUrl: actionLink, name: fullName, roleLabel: 'Client team member', invitedBy: ctx.name || 'Your company administrator' })
     const sent = await sendEmail({ to: email, subject: mail.subject, html: mail.html })
-    if (!sent.ok) message = 'The account was created, but the invitation email could not be sent. Ask Robust Gifting to resend it.'
+    if (!sent.ok) message = 'The account was created, but the invitation email could not be sent. Ask GiftDesk to resend it.'
   }
 
   await writeAudit(ctx.admin, { action: 'client_invite_member', entity: 'profiles', entityId: created.user.id, next: { company_id: ctx.companyId, role: 'client_user', invited_by: ctx.userId }, userId: ctx.userId })
@@ -112,7 +112,7 @@ export async function setCompanyMemberActive(memberId: string, active: boolean):
   if (!member || member.company_id !== ctx.companyId || (member.role !== 'client_user' && member.role !== 'client_admin')) {
     return { error: 'Member not found.' }
   }
-  if (member.role === 'client_admin') return { error: 'Administrators are managed by Robust Gifting.' }
+  if (member.role === 'client_admin') return { error: 'Administrators are managed by GiftDesk.' }
 
   const { error } = await ctx.admin.from('profiles').update({ is_active: active }).eq('id', memberId).eq('company_id', ctx.companyId)
   if (error) return { error: 'We could not update this member. Please try again.' }

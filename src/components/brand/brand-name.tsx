@@ -13,7 +13,7 @@ export function BrandName({
       className={cn('font-serif font-normal not-italic tracking-normal', className)}
       style={{ fontWeight: 400, fontStyle: 'normal' }}
     >
-      Robust Gifting
+      GiftDesk
     </Tag>
   )
 }

@@ -285,8 +285,8 @@ export function StoreHeader({
         <button type="button" onClick={() => setDrawer(true)} aria-label="Open menu" className="-ml-1 flex h-10 w-10 items-center justify-center rounded-full text-[var(--rg-ink)] hover:bg-[var(--rg-sand)] lg:hidden">
           <Menu size={21} />
         </button>
-        <Link href={personal ? '/personalized' : '/home'} className="flex shrink-0 items-center gap-2.5" aria-label="Robust Gifting home">
-          <Image src="/logo.png" alt="Robust Gifting logo" width={80} height={80} priority className="h-9 w-9 rounded-full lg:h-10 lg:w-10" />
+        <Link href={personal ? '/personalized' : '/home'} className="flex shrink-0 items-center gap-2.5" aria-label="GiftDesk home">
+          <Image src="/logo.png" alt="GiftDesk logo" width={80} height={80} priority className="h-9 w-9 rounded-full lg:h-10 lg:w-10" />
           <span className="block leading-none">
             <span className="block font-serif text-[18px] tracking-[0.02em] text-[var(--rg-ink)] sm:text-[19px] lg:text-[21px]">Robust</span>
             <span className="mt-0.5 hidden text-[9.5px] font-medium uppercase tracking-[0.42em] text-[var(--rg-gold-ink)] sm:block">Gifting</span>
@@ -437,7 +437,7 @@ export function StoreHeader({
                         <Link href={item.href} onClick={closeMenu} className="group/p relative flex w-[240px] shrink-0 flex-col overflow-hidden bg-[var(--rg-ink)] p-6 text-white">
                           <span aria-hidden="true" className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[radial-gradient(circle,rgba(221,186,116,0.35),transparent_70%)] transition-transform duration-700 group-hover/p:scale-125" />
                           <span aria-hidden="true" className="pointer-events-none absolute inset-3 rounded-[16px] border border-[var(--rg-gold-2)]/25" />
-                          <Image src="/logo.png" alt="Robust Gifting logo" width={80} height={80} className="relative h-10 w-10 rounded-full ring-1 ring-[var(--rg-gold-2)]/50" />
+                          <Image src="/logo.png" alt="GiftDesk logo" width={80} height={80} className="relative h-10 w-10 rounded-full ring-1 ring-[var(--rg-gold-2)]/50" />
                           <span className="relative mt-auto pt-10 text-[10px] font-semibold uppercase tracking-[0.26em] text-[var(--rg-gold-2)]">{item.promo.eyebrow}</span>
                           <span className="relative mt-2 font-serif text-[22px] leading-[1.15]">{item.promo.title}</span>
                           <span className="relative mt-2 text-[12.5px] leading-relaxed text-white/65">{item.promo.text}</span>

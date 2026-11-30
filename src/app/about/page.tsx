@@ -8,7 +8,7 @@ import { OrderSteps, PillLink } from '@/components/store/blocks'
 
 export const metadata: Metadata = {
   title: 'About us',
-  description: 'Robust Gifting puts together corporate and personal gifts: curated products, your branding, careful packing and tracked delivery across India.',
+  description: 'GiftDesk puts together corporate and personal gifts: curated products, your branding, careful packing and tracked delivery across India.',
 }
 
 /**
@@ -24,7 +24,7 @@ export default function AboutPage() {
         <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[var(--rg-ink)]/60 to-[var(--rg-ink)]" />
         <Container className="relative py-20 sm:py-28">
           <div className="ml-auto max-w-xl">
-            <p className="text-[11px] font-medium uppercase tracking-[0.24em] text-[var(--rg-gold-2)]">About Robust Gifting</p>
+            <p className="text-[11px] font-medium uppercase tracking-[0.24em] text-[var(--rg-gold-2)]">About GiftDesk</p>
             <h1 className="mt-2 font-serif text-[36px] leading-[1.08] sm:text-[52px]">
               Gifts people keep, <span className="rg-foil italic">delivered properly</span>
             </h1>

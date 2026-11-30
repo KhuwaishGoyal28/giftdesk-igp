@@ -14,7 +14,7 @@ function firstParam(value: string | string[] | undefined) {
 }
 
 export const metadata: Metadata = {
-  title: { absolute: "Robust Gifting — Gift Sets, Bottles, Diaries & More" },
+  title: { absolute: "GiftDesk — Gift Sets, Bottles, Diaries & More" },
   description: "Gift sets, bottles, diaries and everyday gifts, packed with care and delivered across India.",
 }
 

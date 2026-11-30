@@ -27,7 +27,7 @@ export async function updateOrgSettings(formData: FormData) {
 
   // organisation_name / default_tax_percent are NOT NULL - an emptied field keeps a sane default rather than failing the save.
   const payload = {
-    organisation_name: String(formData.get('organisation_name') || '').trim() || 'Robust Gifting',
+    organisation_name: String(formData.get('organisation_name') || '').trim() || 'GiftDesk',
     default_tax_percent: tax ?? 18,
     currency: String(formData.get('currency') || 'INR'),
     delivery_charge: deliveryCharge ?? 0,

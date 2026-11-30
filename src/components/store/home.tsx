@@ -226,7 +226,7 @@ export async function StoreHome({ mode, priceView }: { mode: GiftMode; priceView
 
   return (
     <div className="pb-4">
-      <h1 className="sr-only">{personal ? 'Robust Gifting — personal gifts, gift sets and everyday gifts delivered across India' : 'Robust Gifting — corporate gifts and gift sets, branded with your logo and delivered across India'}</h1>
+      <h1 className="sr-only">{personal ? 'GiftDesk — personal gifts, gift sets and everyday gifts delivered across India' : 'GiftDesk — corporate gifts and gift sets, branded with your logo and delivered across India'}</h1>
 
       {/* Hero */}
       <div className="pt-5 sm:pt-6">
@@ -451,7 +451,7 @@ export async function StoreHome({ mode, priceView }: { mode: GiftMode; priceView
       <Reveal>
       {/* How it works / Why us */}
       <Container className="mt-14 sm:mt-20">
-        <SectionHead eyebrow="Why Robust Gifting" title={personal ? 'Gifting, handled end to end' : 'How it works'} line={personal ? 'From choosing the gift to tracked delivery at the door.' : 'Four steps from choosing the gift to delivery, with your approval before anything is printed.'} />
+        <SectionHead eyebrow="Why GiftDesk" title={personal ? 'Gifting, handled end to end' : 'How it works'} line={personal ? 'From choosing the gift to tracked delivery at the door.' : 'Four steps from choosing the gift to delivery, with your approval before anything is printed.'} />
         <OrderSteps variant={personal ? 'personal' : 'corporate-short'} />
       </Container>
       </Reveal>

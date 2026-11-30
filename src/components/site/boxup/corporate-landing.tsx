@@ -21,7 +21,7 @@ const SLIDES: HeroSlide[] = [
 
 const FAQS = [
   { q: 'Why do I need to sign in?', a: 'Every company gets its own catalogue, prices and minimum quantities. Signing in with your work email shows exactly what is available to your company.' },
-  { q: 'Who can get access?', a: 'Employees of companies onboarded with Robust Gifting. Access can be limited to your company email domain (for example @yourcompany.com), and your company admin can add colleagues.' },
+  { q: 'Who can get access?', a: 'Employees of companies onboarded with GiftDesk. Access can be limited to your company email domain (for example @yourcompany.com), and your company admin can add colleagues.' },
   { q: 'My company is not onboarded yet. What now?', a: 'Create an account with your work email or send an enquiry below. Our team will set up your company catalogue and get back to you.' },
   { q: 'Can I still buy a single gift?', a: 'Yes. Personalized Gifts is open to everyone: browse, add to cart and pay online.' },
 ]

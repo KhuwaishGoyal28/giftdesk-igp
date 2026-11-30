@@ -7,7 +7,7 @@ import { ProductImage } from '@/components/ui/product-image'
 import { cn } from '@/lib/utils'
 
 /**
- * Home-page sections with Robust Gifting's own gifting theme. The section types follow big gifting stores
+ * Home-page sections with GiftDesk's own gifting theme. The section types follow big gifting stores
  * (shortcut bar, occasion row, celebration tiles, budget picker, product shelves…), but every visual is ours:
  * gift-box lids with bows, ribbon-tied parcels, polaroids with gold tape, price tags hanging from a gold ribbon,
  * a gold display shelf and a wax seal. Photos are real catalogue photos.
@@ -237,7 +237,7 @@ export function SealBand({ points, tagline }: { points: { title: string; icon: R
       <span aria-hidden="true" className="pointer-events-none absolute -right-10 -top-10 h-48 w-48 rounded-full bg-white/40" />
       <div className="relative flex flex-col items-center gap-6 lg:flex-row lg:justify-between">
         <span className="relative flex h-24 w-24 shrink-0 items-center justify-center rounded-full p-[2px] shadow-[0_14px_26px_-12px_rgba(22,21,43,.6)]" style={{ background: 'linear-gradient(140deg,#F2DDA9,#9A7230 55%,#E9D29E)' }}>
-          <MediaImage entry={media('site', 'logo')} alt="Robust Gifting" className="h-full w-full rounded-full" />
+          <MediaImage entry={media('site', 'logo')} alt="GiftDesk" className="h-full w-full rounded-full" />
         </span>
         <ul className="grid flex-1 grid-cols-2 gap-4 sm:grid-cols-4 lg:px-8">
           {points.map((p) => (

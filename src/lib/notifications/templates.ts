@@ -26,7 +26,7 @@ type TemplateDef = {
 export const TEMPLATES: Record<TemplateKey, TemplateDef> = {
   order_created_customer: {
     params: ['customer_name', 'order_number', 'amount'],
-    render: (p) => `Hi ${p.customer_name}, thank you for your order ${p.order_number} with Robust Gifting (${p.amount}). We will keep you posted as it progresses.`,
+    render: (p) => `Hi ${p.customer_name}, thank you for your order ${p.order_number} with GiftDesk (${p.amount}). We will keep you posted as it progresses.`,
   },
   order_created_staff: {
     params: ['order_number', 'order_type', 'customer_name', 'amount'],
@@ -42,7 +42,7 @@ export const TEMPLATES: Record<TemplateKey, TemplateDef> = {
   },
   order_status_customer: {
     params: ['customer_name', 'order_number', 'status'],
-    render: (p) => `Hi ${p.customer_name}, your Robust Gifting order ${p.order_number} is now: ${p.status}.`,
+    render: (p) => `Hi ${p.customer_name}, your GiftDesk order ${p.order_number} is now: ${p.status}.`,
   },
   order_status_staff: {
     params: ['order_number', 'status'],
@@ -58,11 +58,11 @@ export const TEMPLATES: Record<TemplateKey, TemplateDef> = {
   },
   requirement_update_customer: {
     params: ['customer_name', 'requirement_name', 'update'],
-    render: (p) => `Hi ${p.customer_name}, update on your requirement "${p.requirement_name}": ${p.update}. Open your Robust Gifting portal to continue.`,
+    render: (p) => `Hi ${p.customer_name}, update on your requirement "${p.requirement_name}": ${p.update}. Open your GiftDesk portal to continue.`,
   },
   product_available_customer: {
     params: ['customer_name', 'product_summary'],
-    render: (p) => `Hi ${p.customer_name}, new in your Robust Gifting catalogue: ${p.product_summary}. Open your portal to take a look.`,
+    render: (p) => `Hi ${p.customer_name}, new in your GiftDesk catalogue: ${p.product_summary}. Open your portal to take a look.`,
   },
   requirement_update_staff: {
     params: ['company_name', 'requirement_name', 'update'],

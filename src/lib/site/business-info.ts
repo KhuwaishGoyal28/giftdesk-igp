@@ -9,7 +9,7 @@ const env = (key: string) => (process.env[key] || '').trim() || null
 
 export const BUSINESS = {
   /** Registered or trading name shown in policies. */
-  legalName: env('NEXT_PUBLIC_BUSINESS_LEGAL_NAME') || 'Robust Gifting',
+  legalName: env('NEXT_PUBLIC_BUSINESS_LEGAL_NAME') || 'GiftDesk',
   phone: env('NEXT_PUBLIC_BUSINESS_PHONE'),
   email: env('NEXT_PUBLIC_BUSINESS_EMAIL'),
   /** Full postal address, one line. */
@@ -26,7 +26,7 @@ export const BUSINESS = {
   hours: env('NEXT_PUBLIC_BUSINESS_HOURS'),
 }
 
-export function whatsappHref(message = 'Hi Robust Gifting, I would like a quote.'): string | null {
+export function whatsappHref(message = 'Hi GiftDesk, I would like a quote.'): string | null {
   return BUSINESS.whatsapp ? `https://wa.me/${BUSINESS.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(message)}` : null
 }
 

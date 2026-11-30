@@ -90,7 +90,7 @@ export function PwaInstallButton({
         // positioning from `sm` up, where there's room for it either way.
         <div className="fixed inset-x-4 top-16 z-50 rounded-md border border-[#E2E8F0] bg-white p-3 text-left text-xs leading-relaxed text-[#1B2430] shadow-lg sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-72">
           <div className="mb-2 flex items-start justify-between gap-2">
-            <p className="font-medium">Install Robust Gifting</p>
+            <p className="font-medium">Install GiftDesk</p>
             <button type="button" aria-label="Close" onClick={() => setHintOpen(false)} className="text-[#5C6570]">
               <X size={14} />
             </button>
@@ -116,7 +116,7 @@ export function PwaInstallButton({
               <p>
                 Then look for the install icon in the address bar, or open the browser menu →{' '}
                 <span className="font-medium text-[#1B2430]">Install app</span> /{' '}
-                <span className="font-medium text-[#1B2430]">Install Robust Gifting</span>.
+                <span className="font-medium text-[#1B2430]">Install GiftDesk</span>.
               </p>
             </div>
           )}

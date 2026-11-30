@@ -5,7 +5,7 @@ import { parseOrderNumberParam } from '@/lib/orders/tracking-lookup'
 
 export const metadata: Metadata = {
   title: 'Track your order',
-  description: 'Check the status of your Robust Gifting order with your order number and email.',
+  description: 'Check the status of your GiftDesk order with your order number and email.',
   robots: { index: false, follow: false },
 }
 

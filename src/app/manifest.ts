@@ -3,8 +3,8 @@ import type { MetadataRoute } from 'next'
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: '/',
-    name: 'Robust Gifting',
-    short_name: 'Robust Gifting',
+    name: 'GiftDesk',
+    short_name: 'GiftDesk',
     description:
       'Corporate and personal gifting: browse gifts, request quotes and track orders.',
     start_url: '/?source=pwa',

@@ -43,27 +43,27 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: 'cover',
 }
-const SHARE_IMAGE = { url: '/og-default.jpg', width: 1200, height: 630, alt: 'Robust Gifting — corporate and personal gifts' }
+const SHARE_IMAGE = { url: '/og-default.jpg', width: 1200, height: 630, alt: 'GiftDesk — corporate and personal gifts' }
 
 export const metadata: Metadata = {
   // Absolute URLs for share previews (WhatsApp, LinkedIn…). SITE_URL / Vercel production URL; localhost in dev.
   metadataBase: new URL(siteOrigin() || 'http://localhost:3000'),
-  title: { default: 'Robust Gifting — Corporate & Personal Gifts', template: '%s · Robust Gifting' },
+  title: { default: 'GiftDesk — Corporate & Personal Gifts', template: '%s · GiftDesk' },
   description:
     'Corporate and personal gifts: gift sets, bottles, diaries and gadgets, branded with your logo and delivered across India.',
   openGraph: {
     type: 'website',
-    siteName: 'Robust Gifting',
+    siteName: 'GiftDesk',
     locale: 'en_IN',
     images: [SHARE_IMAGE],
   },
   twitter: { card: 'summary_large_image', images: [SHARE_IMAGE.url] },
-  applicationName: 'Robust Gifting',
+  applicationName: 'GiftDesk',
   manifest: '/manifest.webmanifest',
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'Robust Gifting',
+    title: 'GiftDesk',
   },
   formatDetection: {
     telephone: false,

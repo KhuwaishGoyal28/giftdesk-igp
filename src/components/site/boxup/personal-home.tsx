@@ -272,7 +272,7 @@ export async function PersonalHome() {
         <div className="mx-auto max-w-[1280px] px-4 sm:px-[80px]">
           <h2 className="font-serif text-2xl text-[#121212]">Personalised Gift Hampers in India for Every Occasion</h2>
           <p className="mt-4 text-[14px] leading-relaxed text-[#14141F]">
-            Discover personalised gifts and hampers from Robust Gifting, with {products.length} gifts across {categories.length} categories. Add names, photos and messages to make each one feel made for the person receiving it, whether it is a birthday, an anniversary, a housewarming or just because.
+            Discover personalised gifts and hampers from GiftDesk, with {products.length} gifts across {categories.length} categories. Add names, photos and messages to make each one feel made for the person receiving it, whether it is a birthday, an anniversary, a housewarming or just because.
           </p>
           <details className="group mt-2 text-[14px] leading-relaxed text-[#14141F]">
             <summary className="cursor-pointer list-none text-[#B08A4E] underline underline-offset-2">

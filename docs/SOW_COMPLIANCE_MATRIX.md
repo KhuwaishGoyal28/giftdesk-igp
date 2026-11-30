@@ -1,6 +1,6 @@
 # Scope of Work compliance matrix
 
-Reference: `Robust Gifting CRM - Scope of Work-final.pdf` (7 pages, 26 October 2026). Section and page numbers below refer to that PDF.
+Reference: `GiftDesk CRM - Scope of Work-final.pdf` (7 pages, 26 October 2026). Section and page numbers below refer to that PDF.
 
 **How to read this.** The audit was a code review of the repository plus local checks: `npx tsc --noEmit`, 33 test files (`scripts/test-*.mts`, run with `npm test`; unit tests plus server actions called against an in-memory fake database), `npm run build`, and browser/HTTP checks of public routes at 375px. No database was available, so nothing that reads or writes Supabase, depends on RLS, sends a real email/WhatsApp message or takes a real payment has been exercised.
 

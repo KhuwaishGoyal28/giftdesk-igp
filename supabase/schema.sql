@@ -1,6 +1,6 @@
--- Robust Gifting - complete database baseline
+-- GiftDesk - complete database baseline
 -- Captures the full schema (tables, constraints, indexes, functions, triggers,
--- RLS policies, storage buckets and grants) as applied to the Robust Gifting
+-- RLS policies, storage buckets and grants) as applied to the GiftDesk
 -- Supabase project. The dated files in supabase/migrations/ are retained as the
 -- incremental history; every change in them is already folded into this file.
 
@@ -429,7 +429,7 @@ create table if not exists public.orders (
 
 create table if not exists public.org_settings (
   id integer default 1 not null,
-  organisation_name text default 'Robust Gifting'::text not null,
+  organisation_name text default 'GiftDesk'::text not null,
   default_tax_percent numeric(5,2) default 18 not null,
   currency text default 'INR'::text not null,
   updated_at timestamp with time zone default now() not null
@@ -2195,7 +2195,7 @@ revoke insert, update, delete, truncate on table public.catalogue_responses from
 -- Organisation settings row
 -- ---------------------------------------------------------------------------
 insert into public.org_settings (id, organisation_name, default_tax_percent, currency)
-values (1, 'Robust Gifting', 18, 'INR')
+values (1, 'GiftDesk', 18, 'INR')
 on conflict (id) do nothing;
 
 -- ======================================================================
@@ -2339,7 +2339,7 @@ create trigger audit_company_product_access
 
 -- >>> migrations/20260903_operational_crm_control_center.sql
 -- Applied remotely via Supabase MCP on 2026-09-03
--- Applied to the Robust Gifting Supabase project
+-- Applied to the GiftDesk Supabase project
 -- Adds quality department, orders.campaign_id, client order/invoice RLS,
 -- stage history on advance_order_stage, and operational indexes.
 -- Data was not reset.

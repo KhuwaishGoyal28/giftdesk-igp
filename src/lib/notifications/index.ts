@@ -287,7 +287,7 @@ export function notifyOrderStatusChanged(orderId: string, statusLabel: string) {
       })
     }
     await enqueueAndDispatch(admin, inputs)
-    await emailB2cCustomer(admin, order.id, order.storefront_checkout_id as string | null, order.order_number as string, `order_status_${order.status}`, `Your order ${order.order_number} is now: ${statusLabel}`, [`Your Robust Gifting order ${order.order_number} is now: ${statusLabel}.`], String(order.updated_at || ''))
+    await emailB2cCustomer(admin, order.id, order.storefront_checkout_id as string | null, order.order_number as string, `order_status_${order.status}`, `Your order ${order.order_number} is now: ${statusLabel}`, [`Your GiftDesk order ${order.order_number} is now: ${statusLabel}.`], String(order.updated_at || ''))
   })
 }
 

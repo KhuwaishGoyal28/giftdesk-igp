@@ -1,6 +1,6 @@
-# Robust Gifting CRM — Session Handoff
+# GiftDesk CRM — Session Handoff
 
-Context dump of everything done in one long working session on `robust-gifting-crm` (Next.js 16 + Supabase + Vercel + Resend), for continuity in a fresh Claude Code chat. Two local clones exist and are kept in sync: `C:\VI\Robust Gifting\robust-gifting-crm` (primary) and `C:\VI\Robust Gifting\source-repo` (mirror, fast-forwarded after every push). Repo: `https://github.com/VIAayush/robust-gifting-crm.git`.
+Context dump of everything done in one long working session on `giftdesk-crm` (Next.js 16 + Supabase + Vercel + Resend), for continuity in a fresh Claude Code chat. Two local clones exist and are kept in sync: `C:\VI\GiftDesk\giftdesk-crm` (primary) and `C:\VI\GiftDesk\source-repo` (mirror, fast-forwarded after every push). Repo: `https://github.com/VIAayush/giftdesk-crm.git`.
 
 Commits below are listed oldest → newest; all are pushed to `main` and both local clones are up to date as of the end of this session (HEAD = `30d1e26`).
 
@@ -83,14 +83,14 @@ By the time this session picked back up, the user (or a prior session) had alrea
 User reported: no emails at all for signup or password reset. Root cause was two independent things, found by checking Vercel directly:
 
 1. `RESEND_API_KEY` / `RESEND_FROM_EMAIL` had only just been added to Vercel's **Production** environment minutes before, and Vercel only applies new env vars to the *next* build — the live deployment was still running without them. Fixed by triggering a fresh deploy (`vercel redeploy`).
-2. `RESEND_FROM_EMAIL`'s actual value was malformed — checked directly via `vercel env run` from a clean directory (bypassing local `.env` fallback) and found it was literally just `viralinboundnotifications.com` (29 chars, no `@`, no `<>`), which Resend's API rejects outright as an invalid `from` field. Removed and re-added with the correct value; the user then set their own corrected value (`leads@viralinboundnotifications.com`) directly in Vercel, and a redeploy picked it up. Verified live: both signup and password-reset emails confirmed `delivered` via Resend's API on the production domain.
+2. `RESEND_FROM_EMAIL`'s actual value was malformed — checked directly via `vercel env run` from a clean directory (bypassing local `.env` fallback) and found it was literally just `growthloopnotifications.com` (29 chars, no `@`, no `<>`), which Resend's API rejects outright as an invalid `from` field. Removed and re-added with the correct value; the user then set their own corrected value (`leads@growthloopnotifications.com`) directly in Vercel, and a redeploy picked it up. Verified live: both signup and password-reset emails confirmed `delivered` via Resend's API on the production domain.
 
 ---
 
 ## 9. Spam-folder placement + local dev port pinning
 **Commits:** `b7e4f26`, `30d1e26`
 
-- Checked SPF/DKIM/DMARC directly against Resend's domain API for `viralinboundnotifications.com` — all three are correctly configured and verified. Spam placement is very likely a domain-reputation issue (the domain is ~2 months old and sends transactional mail for several unrelated products under different display names, a classic spam-filter red flag) that improves with time/consistent sending, not something a code fix resolves outright. Added a "check your spam or junk folder" note to both the signup and password-reset success messages (`src/app/login/actions.ts`).
+- Checked SPF/DKIM/DMARC directly against Resend's domain API for `growthloopnotifications.com` — all three are correctly configured and verified. Spam placement is very likely a domain-reputation issue (the domain is ~2 months old and sends transactional mail for several unrelated products under different display names, a classic spam-filter red flag) that improves with time/consistent sending, not something a code fix resolves outright. Added a "check your spam or junk folder" note to both the signup and password-reset success messages (`src/app/login/actions.ts`).
 - User hit HTTP 431 again on `localhost:3000` after clicking a confirmation link. Root cause this time: `next dev` picks whatever port is free on each restart, so a confirmation email's `redirect_to` (built from the request's actual origin at signup time) can end up pointing at a port that a *different, unrelated local project* later claims — one with its own smaller default header limit and none of this app's pruned cookies. Pinned the local dev server to a fixed port (`next dev -p 3847`) in `package.json`'s `dev` script only — **`start` was deliberately left untouched**, since Vercel controls its own port binding in production and a hardcoded `-p` there could break the live deployment.
 - Also confirmed directly against Supabase that the specific account the user was stuck on (`aayush.work54@gmail.com`) **was already confirmed** (29 seconds after the click) — the 431 happened *after* Supabase's own server-side verification already succeeded, so it was a broken redirect, not a blocked signup. No account-level action was needed, just sign in normally.
 
@@ -100,7 +100,7 @@ User reported: no emails at all for signup or password reset. Root cause was two
 
 - **Browser cookie bloat is not fully resolved** — the LRU pruner only stops it from getting *worse*. Any origin (`localhost:3000` especially, shared across several unrelated local projects on this machine) that's already over the header-size limit needs a manual "clear site data" in the browser; no code can do this retroactively.
 - **Spam placement** is a reputation issue, not a config bug — don't re-investigate SPF/DKIM/DMARC unless something actually changes; they're verified correct as of this session.
-- **`RESEND_FROM_EMAIL`** in Vercel production is currently `leads@viralinboundnotifications.com` (a valid bare email, no display-name wrapper needed — Resend accepts either format).
+- **`RESEND_FROM_EMAIL`** in Vercel production is currently `leads@growthloopnotifications.com` (a valid bare email, no display-name wrapper needed — Resend accepts either format).
 - **Local dev now runs on a fixed port**: `http://localhost:3847` (was previously whatever `next dev` picked, e.g. 62496, 57207, or 3000, at various points in this session — old references to those ports in prior conversation history are stale).
 - **`node_modules/next/dist/docs`** — this repo's `AGENTS.md` explicitly warns Next.js here has real breaking changes from training data; read the bundled docs before writing Next.js code, don't assume standard behavior (this is how the `startTransition` sign-out bug and a couple of others were actually found).
 - Test/throwaway Supabase users created during verification in this session were cleaned up each time; none should remain.

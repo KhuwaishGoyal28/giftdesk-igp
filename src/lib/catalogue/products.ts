@@ -62,7 +62,7 @@ export type PublicProduct = {
   name: string
   /** Supplier SKU. Internal (search, cart lines sent to staff); never render it on a public page — use `code`. */
   sku: string
-  /** Public Robust Gifting code (RG-…), or null. */
+  /** Public GiftDesk code (RG-…), or null. */
   code: string | null
   description: string | null
   image_url: string | null
